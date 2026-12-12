@@ -18,7 +18,7 @@
 	"devDependencies": {
 		"@wordpress/env": "^10.17.0",
 		"@wordpress/icons": "^10.17.0",
-		"@wordpress/scripts": "^30.10.0",
+		"@wordpress/scripts": "^37.3.0",
 		"gulp": "^5.0.0",
 		"gulp-sass": "^6.0.0",
 		"gulp-uglify": "^3.0.2",
